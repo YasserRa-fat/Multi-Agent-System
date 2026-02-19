@@ -52,7 +52,7 @@ The final report is printed to the terminal and saved as `report.md`.
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/multi-agent-system.git
+git clone https://github.com/YasserRa-fat/Multi-Agent-System.git
 cd multi-agent-system
 
 python -m venv venv
